@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Server DB and env
+server/messages.db
+server/messages.json
+server/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
